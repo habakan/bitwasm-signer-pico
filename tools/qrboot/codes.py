@@ -220,6 +220,6 @@ ap.add_argument("--anim-version", type=int, default=20, help="version of anim.ht
 ap.add_argument("--lang", choices=sorted(TEXT), default="en")
 ap.add_argument("--pngs", action="store_true", help="also write each code as qr-NN.png")
 ap.add_argument("--module", type=float, default=0.32, help="printed module size in mm")
-ap.add_argument("--loader-url", default="https://bitwasm-project.github.io/bitwasm-signer-pico/qrboot/")
+ap.add_argument("--loader-url", default="https://habakan.github.io/bitwasm-signer-pico/qrboot/")
 args = ap.parse_args()
 pack(args) if args.mode == "pack" else text(args)
