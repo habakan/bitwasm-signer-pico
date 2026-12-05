@@ -9,7 +9,7 @@ publish = false
 crate-type = ["staticlib"]
 
 [dependencies]
-bitwasm-signer-qr = { git = "https://github.com/bitwasm-project/bitwasm-signer", rev = "df882bd9c5402e9d32eca0fee2d80f32c87b329e", default-features = false }
+bitwasm-signer-qr = { git = "https://github.com/habakan/bitwasm-signer", rev = "df882bd9c5402e9d32eca0fee2d80f32c87b329e", default-features = false }
 
 # small sizes the reader for QVGA and versions up to 15, as the device needs; the Mac loader (tools/qrboot)
 # builds without it to read every version
